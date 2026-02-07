@@ -1,0 +1,168 @@
+{
+  "country": "Bangladesh",
+  "time_range": "1971-2026",
+  "unit": "Richter Magnitude",
+  "earthquakes": [
+    {
+      "id": 1,
+      "date": "1988-02-06",
+      "region": "Sylhet",
+      "magnitude": 5.9,
+      "impact": "Moderate damage reported"
+    },
+    {
+      "id": 2,
+      "date": "1989-06-12",
+      "region": "Khulna",
+      "magnitude": 5.8,
+      "impact": "Minor to moderate damage"
+    },
+    {
+      "id": 3,
+      "date": "1997-11-21",
+      "region": "Chittagong (BD–India–Myanmar border)",
+      "magnitude": 6.1,
+      "impact": "23 deaths reported"
+    },
+    {
+      "id": 4,
+      "date": "1999-07-22",
+      "region": "Maheshkhali Island",
+      "magnitude": 5.2,
+      "impact": "Moderate damage"
+    },
+    {
+      "id": 5,
+      "date": "2001-12-19",
+      "region": "Dhaka",
+      "magnitude": 4.5,
+      "impact": "Minor damage, ~100 injured"
+    },
+    {
+      "id": 6,
+      "date": "2002-06-20",
+      "region": "Rangpur",
+      "magnitude": 4.5,
+      "impact": "Minor damage"
+    },
+    {
+      "id": 7,
+      "date": "2003-07-26",
+      "region": "Chittagong (Barkal Fault)",
+      "magnitude": 5.7,
+      "impact": "2 deaths, ~25 injured"
+    },
+    {
+      "id": 8,
+      "date": "2003-07-27",
+      "region": "Chittagong",
+      "magnitude": 5.5,
+      "impact": "Additional damage reported"
+    },
+    {
+      "id": 9,
+      "date": "2007-11-07",
+      "region": "Chittagong",
+      "magnitude": 5.5,
+      "impact": "Minor damage"
+    },
+    {
+      "id": 10,
+      "date": "2008-07-26",
+      "region": "Dhaka",
+      "magnitude": 4.8,
+      "impact": "About 25 injured"
+    },
+    {
+      "id": 11,
+      "date": "2008-09-20",
+      "region": "Chandpur",
+      "magnitude": 4.5,
+      "impact": "Minor event"
+    },
+    {
+      "id": 12,
+      "date": "2010-09-10",
+      "region": "Chittagong",
+      "magnitude": 5.1,
+      "impact": "Slight damage"
+    },
+    {
+      "id": 13,
+      "date": "2012-03-18",
+      "region": "Dhaka",
+      "magnitude": 4.5,
+      "impact": "Felt strongly in capital"
+    },
+    {
+      "id": 14,
+      "date": "2021-11-26",
+      "region": "Chittagong (Indo-Burma Zone)",
+      "magnitude": 6.2,
+      "impact": "Some injuries, slight damage"
+    },
+    {
+      "id": 15,
+      "date": "2023-05-05",
+      "region": "Dhaka",
+      "magnitude": 4.3,
+      "impact": "Felt across city"
+    },
+    {
+      "id": 16,
+      "date": "2023-06-16",
+      "region": "Sylhet",
+      "magnitude": 5.0,
+      "impact": "Moderate tremor"
+    },
+    {
+      "id": 17,
+      "date": "2023-08-24",
+      "region": "Sylhet",
+      "magnitude": 5.5,
+      "impact": "Moderate impact"
+    },
+    {
+      "id": 18,
+      "date": "2023-12-02",
+      "region": "Chittagong",
+      "magnitude": 5.5,
+      "impact": "Over 200 injured"
+    },
+    {
+      "id": 19,
+      "date": "2024-09-23",
+      "region": "Sarankhola, Khulna",
+      "magnitude": 4.2,
+      "impact": "Moderate event"
+    },
+    {
+      "id": 20,
+      "date": "2025-11-21",
+      "region": "Narsingdi",
+      "magnitude": 5.6,
+      "impact": "~10 deaths, over 600 injured"
+    },
+    {
+      "id": 21,
+      "date": "2025-11-22",
+      "region": "Narsingdi",
+      "magnitude": 4.3,
+      "impact": "Aftershock"
+    },
+    {
+      "id": 22,
+      "date": "2025-12-04",
+      "region": "Narsingdi",
+      "magnitude": 4.1,
+      "impact": "Minor tremor"
+    },
+    {
+      "id": 23,
+      "date": "2026-02-02",
+      "region": "Satkhira, Khulna",
+      "magnitude": 4.1,
+      "impact": "Felt in southern Bangladesh"
+    }
+  ]
+}
